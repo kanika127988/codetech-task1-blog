@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Codtech Task 1 — Blog</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="container">
+    <header class="topbar">
+      <h1>Dev Blog</h1>
+      <div id="auth-status"></div>
+    </header>
+
+    <section id="auth-card" class="card">
+      <h2 id="auth-title">Login</h2>
+      <form id="auth-form">
+        <input type="text" id="name" placeholder="Full name (for register)" class="hidden" />
+        <input type="email" id="email" placeholder="Email" required />
+        <input type="password" id="password" placeholder="Password (6+ chars)" required />
+        <button type="submit" id="auth-submit">Login</button>
+      </form>
+      <button type="button" id="toggle-auth" class="link-btn">Need an account? Register</button>
+      <p id="auth-error" class="error"></p>
+    </section>
+
+    <section id="editor-card" class="card hidden">
+      <h2 id="editor-title">Write a Post</h2>
+      <form id="post-form">
+        <input type="hidden" id="editing-id" />
+        <input type="text" id="post-title" placeholder="Post title" required />
+        <textarea id="post-content" rows="5" placeholder="Write your post..." required></textarea>
+        <div class="row">
+          <button type="submit">Publish</button>
+          <button type="button" id="cancel-edit" class="secondary hidden">Cancel</button>
+        </div>
+      </form>
+    </section>
+
+    <section>
+      <h2>Latest Posts</h2>
+      <div id="posts-list"></div>
+    </section>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
