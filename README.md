@@ -81,4 +81,8 @@ codetech-task1-blog/
 | :---: | :---: | :---: | :---: |
 | ![Login](./screenshots/login.png) | ![Publish](./screenshots/publish.png) | ![Edit](./screenshots/edit.png) | ![Delete](./screenshots/delete.png) |
 
-**Intern ID:** CIS1495
+- **Name:** S. Kanika
+- - **Name:** S. Kanika
+- **Intern ID:** CIS1495
+- **Domain:** Full Stack Web Development
+- **Domain:** Full Stack Web Development
