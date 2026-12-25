@@ -81,3 +81,4 @@ codetech-task1-blog/
 | :---: | :---: | :---: | :---: |
 | ![Login](./screenshots/login.png) | ![Publish](./screenshots/publish.png) | ![Edit](./screenshots/edit.png) | ![Delete](./screenshots/delete.png) |
 
+**Intern ID:** CIS1495
