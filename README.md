@@ -84,4 +84,3 @@ codetech-task1-blog/
 **Name:** S. Kanika
 **Intern ID:** CIS1495
 **Domain:** Full Stack Web Development
-- **Domain:** Full Stack Web Development
